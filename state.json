@@ -13,7 +13,7 @@
     },
     "bitcoin-core/secp256k1": {
       "since": "2026-11-10T23:00:00.000Z",
-      "checked_until": "2026-12-27T20:39:14.257Z",
+      "checked_until": "2026-12-28T06:21:46.253Z",
       "sent": {}
     }
   }
